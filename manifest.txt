@@ -1,0 +1,2 @@
+version=1.0.0
+client.dll eeb317c303ae76ea8d532dfceedd58fdfa2db4f02d85f143e2c12b1dd1720bb9 852480
